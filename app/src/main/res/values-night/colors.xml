@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primary">#42A5F5</color>
+    <color name="primary_dark">#0D47A1</color>
+    <color name="secondary">#81C784</color>
+
+    <!-- AppTheme Colors (Dark Mode) -->
+    <color name="colorPrimary">#42A5F5</color>
+    <color name="colorPrimaryDark">#0D47A1</color>
+    <color name="colorAccent">#81C784</color>
+    <color name="colorBackground">#121212</color>
+    <color name="colorSurface">#1E1E1E</color>
+    <color name="colorPrimaryText">#EFEFEF</color>
+    <color name="colorSecondaryText">#9E9E9E</color>
+
+    <!-- Dark Mode Colors -->
+    <color name="background_dark">#121212</color>
+    <color name="surface_dark">#1E1E1E</color>
+    <color name="on_surface_dark">#EFEFEF</color>
+    <color name="text_secondary_dark">#9E9E9E</color>
+</resources>
